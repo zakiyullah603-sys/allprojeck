@@ -1,3 +1,7 @@
+# Numpy
+# Scipy
+# Matplotib
+
 #soal 11.1
 #Menyelesaikan sistem tridiagonal menggunakan eliminasi Gauss / NumPy.
 
